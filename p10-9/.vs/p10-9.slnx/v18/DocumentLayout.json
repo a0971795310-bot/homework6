@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\homework5\\p10-9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59539EBD-6138-44F1-9CD4-6153806129AF}|p10-9\\p10-9.vcxproj|D:\\homework5\\p10-9\\p10-9\\p10-9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{59539EBD-6138-44F1-9CD4-6153806129AF}|p10-9\\p10-9.vcxproj|solutionrelative:p10-9\\p10-9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "p10-9.cpp",
+              "DocumentMoniker": "D:\\homework5\\p10-9\\p10-9\\p10-9.cpp",
+              "RelativeDocumentMoniker": "p10-9\\p10-9.cpp",
+              "ToolTip": "D:\\homework5\\p10-9\\p10-9\\p10-9.cpp",
+              "RelativeToolTip": "p10-9\\p10-9.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAEMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-09T15:18:45.595Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
